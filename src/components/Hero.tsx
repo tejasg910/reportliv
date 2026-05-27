@@ -98,19 +98,16 @@ export default function Hero() {
               fontSize: "clamp(48px, 7vw, 92px)",
             }}
           >
-            Stop spending{" "}
-            <span style={{ color: "var(--accent)" }}>12 hours</span>
-            <br />a month
-            <br />on client reports.
+            Stop the Sunday{" "}
+            <span style={{ color: "var(--accent)" }}>screenshot</span>
+            <br />marathon.
           </motion.h1>
 
           <motion.p
             variants={item}
             className="text-[20px] text-[--ink-muted] leading-[1.5] mb-8 max-w-[540px]"
           >
-            Reportiv pulls data from Google Analytics and Search Console,
-            then writes a branded monthly report with AI-generated insights.
-            Unlimited clients. $29/mo.
+            Reportiv pulls your client data from GA4, Search Console, Google Ads, and Meta Ads — then writes a branded monthly report with AI insights. Unlimited clients. $29/mo flat. No per-client pricing climbing past $600/month.
           </motion.p>
 
           <motion.div variants={item} className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-4">

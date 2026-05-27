@@ -22,8 +22,7 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   metadataBase: new URL("https://reportiv.vercel.app"),
   title: "Reportiv — Monthly client reports on autopilot for marketing agencies",
-  description:
-    "Auto-generated monthly client reports with AI-written insights. Unlimited clients. $29/mo. Built for solo agencies and small marketing teams.",
+description: "Auto-generated monthly client reports with AI-written insights for marketing agencies. Unlimited clients, $29/mo. Join the waitlist — founding spots open.",
   openGraph: {
     title: "Reportiv — Stop spending 12 hours a month on client reports",
     description:
